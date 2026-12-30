@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f7fb"><title>Aisyah's Dashboard</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--ink:#1e293b;--muted:#64748b;--blue:#2563eb;--line:#e2e8f0;--pale:#eff6ff;--green:#15803d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}.wrap{max-width:760px;margin:auto;padding:22px 16px 40px}.top{display:flex;justify-content:space-between;align-items:center}.brand{font-size:11px;letter-spacing:1.5px;color:var(--muted);font-weight:800}.avatar{width:38px;height:38px;border-radius:50%;background:#dbeafe;color:#1d4ed8;display:grid;place-items:center;font-weight:800}h1{font-size:28px;letter-spacing:-1px;margin:18px 0 4px}.sub{color:var(--muted);font-size:13px;margin:0 0 18px}.hero{background:linear-gradient(120deg,#1d4ed8,#3b82f6);color:white;padding:18px;border-radius:20px;margin-bottom:13px}.hero small{color:#dbeafe}.hero strong{display:block;font-size:26px;margin:4px 0}.hero p{font-size:12px;color:#dbeafe;margin:0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;min-width:0}.card .ico{font-size:20px}.label{font-size:11px;color:var(--muted);margin-top:7px}.value{font-size:20px;font-weight:800;margin-top:3px}.tiny{font-size:10px;color:var(--muted);margin-top:4px}.section{font-size:16px;margin:22px 0 10px}.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.pill{font-size:10px;padding:5px 8px;border-radius:20px;background:#eff6ff;color:#1d4ed8}.item{padding:10px 0;border-top:1px solid var(--line);font-size:12px}.item:first-of-type{border-top:0}.muted{color:var(--muted)}button{border:0;background:var(--blue);color:white;padding:9px 12px;border-radius:10px;font-weight:700;font-size:11px}input,textarea,select{font:inherit;border:1px solid var(--line);border-radius:9px;padding:9px;width:100%;background:white;color:var(--ink)}textarea{min-height:75px;resize:vertical}.progress{height:7px;background:#eaf0f8;border-radius:8px;margin-top:8px;overflow:hidden}.progress span{display:block;height:100%;background:var(--blue);width:0}.noteform{display:grid;gap:8px}.footer{text-align:center;color:var(--muted);font-size:10px;margin-top:22px}
+@media(min-width:560px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.wide{grid-column:span 2}}
+</style></head>
+<body><main class="wrap">
+<div class="top"><div class="brand">PERSONAL COMMAND CENTRE</div><div class="avatar">A</div></div>
+<h1>Hello, Aisyah 👋</h1><p class="sub">Your work, income and daily life — in one place.</p>
+<section class="hero"><small>SHOPEE COMMISSION MONTHLY TARGET</small><strong>RM1,000</strong><p>Current recorded commission: RM0 · Connect a supported report source to automate updates.</p><div class="progress"><span style="width:0%"></span></div></section>
+<section class="grid">
+<div class="card"><div class="ico">🛍️</div><div class="label">Shopee commission</div><div class="value">RM0.00</div><div class="tiny">Target RM1,000 / month</div></div>
+<div class="card"><div class="ico">🎓</div><div class="label">Food Handler Course affiliate</div><div class="value">RM0.00</div><div class="tiny">Target RM500 / month</div></div>
+<div class="card"><div class="ico">📁</div><div class="label">Active projects</div><div class="value">0</div><div class="tiny">HALAL · MESTI · AMB</div></div>
+<div class="card"><div class="ico">🕌</div><div class="label">Waktu solat Selangor</div><div class="value">Zon belum dipilih</div><div class="tiny">Perlu pilih zon rasmi dahulu</div></div>
+<div class="card"><div class="ico">📅</div><div class="label">Calendar</div><div class="value">Events</div><div class="tiny">Tarikh penting & reminders</div></div>
+<div class="card"><div class="ico">📝</div><div class="label">Notes</div><div class="value">Quick notes</div><div class="tiny">Catatan peribadi</div></div>
+</section>
+<h2 class="section">Work reminders <span class="pill">To-do</span></h2>
+<div class="card"><div class="row"><b style="font-size:13px">My task list</b><span class="tiny">Demo interaction</span></div><div class="row" style="margin-top:10px"><input id="task" placeholder="Tambah tugasan..." aria-label="Tugasan"><button id="addtask">Add</button></div><div id="tasks" class="tiny" style="margin-top:8px">Belum ada tugasan.</div></div>
+<h2 class="section">Project tracker</h2>
+<div class="card">
+<div class="item row"><b>HALAL</b><span class="pill">Belum ada data</span></div>
+<div class="item row"><b>MESTI</b><span class="pill">Belum ada data</span></div>
+<div class="item row"><b>AMB</b><span class="pill">Belum ada data</span></div>
+<div class="tiny">Project sebenar akan disimpan dalam database selepas Supabase disambungkan.</div>
+</div>
+<h2 class="section">Daily ibadah</h2>
+<div class="grid">
+<div class="card"><div class="ico">📿</div><b>Daily zikir</b><div class="label">Zikir hari ini</div><div class="value" style="font-size:14px">Subhanallah</div><div class="tiny">33 kali · contoh kandungan</div></div>
+<div class="card"><div class="ico">📖</div><b>Daily surah</b><div class="label">Surah hari ini</div><div class="value" style="font-size:14px">Al-Ikhlas</div><div class="tiny">Contoh pilihan harian</div></div>
+</div>
+<h2 class="section">Quick notes</h2>
+<div class="card noteform"><textarea id="note" placeholder="Tulis nota di sini..."></textarea><button id="savenote">Save note on this device</button><div class="tiny" id="saved">Nota ini hanya disimpan sementara dalam halaman ini.</div></div>
+<div class="footer">AISYAH'S DASHBOARD · Prototype v0.1 · Sample values, not connected to live services</div>
+</main>
+<script>
+const tasks=[];document.getElementById('addtask').onclick=()=>{const i=document.getElementById('task'),v=i.value.trim();if(!v)return;tasks.push(v);i.value='';document.getElementById('tasks').innerHTML=tasks.map((x,n)=>`<div class="item">☐ ${x}</div>`).join('')};
+document.getElementById('savenote').onclick=()=>{document.getElementById('saved').textContent='Nota dimasukkan dalam prototaip. Ia belum disimpan ke akaun atau database.'};
+</script></body></html>
